@@ -1,9 +1,10 @@
-# Donut Duel: The 1 kg High-Protein Recipe
+# Donut Duel — 1 kg High-Protein Donut Recipe
 
-A fluffy high-protein donut recipe built from 1 kg of high-protein flour,
-yielding 24 golden donuts. Exact baker's percentages, timed steps, two
-glazes (vanilla and chocolate), and three fail-proof tips — written for
-beginners.
+A complete donut recipe built on 1 kg of high-protein flour, making 24 fluffy
+donuts. It lists exact amounts for flour, yeast, sugar, eggs, milk, butter
+and salt, timed kneading, proofing and frying steps, two topping variations
+(vanilla glaze and chocolate glaze), and three fail-proof tips so the donuts
+come out risen, soft and never greasy.
 
 ## Run
 
@@ -11,8 +12,9 @@ beginners.
 node main.ts
 ```
 
-This writes the recipe text to `/output/entry.txt` (1–1000 characters).
+The program writes the recipe to `/output/entry.txt` (between 1 and 1000
+characters, UTF-8).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see `LICENSE`.
